@@ -1,4 +1,4 @@
-# ![JONAT Super Clean — Windows remote access review](docs/neon/cover.svg)
+# ![JONAT Super Clean — Windows remote access review](docs/neon/cover.svg?v=cinema1)
 
 A Windows Forms dashboard for reviewing remote access software on a Windows PC. It brings together name-based matching, desktop reports and Microsoft Defender scan controls.
 
